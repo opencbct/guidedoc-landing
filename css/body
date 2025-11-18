@@ -1,0 +1,6 @@
+html,body{
+  margin:0;height:100%;
+  font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);
+  background:#000;  /* 전체 배경 올블랙 */
+}
